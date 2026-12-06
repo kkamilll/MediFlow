@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="index.title">MediFlow | System zarządzania e-receptami</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💊</text></svg>">
+</head>
+<body>
+
+    <div class="app-shell animate-in">
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 16px;">
+            <div class="lang-switcher" role="group" aria-label="Language">
+                <button type="button" class="lang-btn active" data-lang="pl">PL</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </div>
+
+        <header style="text-align: center; margin-bottom: 56px;">
+            <h1>MediFlow</h1>
+            <p data-i18n="index.subtitle" style="color: var(--text-muted); font-size: 1.1rem; font-weight: 500;">
+                Nowoczesna platforma łącząca lekarzy, pacjentów i farmaceutów
+            </p>
+        </header>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px;">
+
+            <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; text-align: center; padding: 44px 28px; margin-bottom: 0;">
+                <div>
+                    <div style="font-size: 3.75rem; margin-bottom: 20px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));">👨‍⚕️</div>
+                    <h2 data-i18n="index.doctorTitle" style="margin-bottom: 14px;">Portal Lekarza</h2>
+                    <p data-i18n="index.doctorDesc" style="color: var(--text-muted); margin-bottom: 28px;">
+                        Wystawiaj bezpieczne e-recepty w kilka sekund. Automatyczna walidacja PESEL i dawkowanie leków.
+                    </p>
+                </div>
+                <a href="doctor.html" class="btn btn-primary" data-i18n="index.doctorBtn">Otwórz Portal Lekarza</a>
+            </div>
+
+            <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; text-align: center; padding: 44px 28px; margin-bottom: 0;">
+                <div>
+                    <div style="font-size: 3.75rem; margin-bottom: 20px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));">💊</div>
+                    <h2 data-i18n="index.pharmacyTitle" style="margin-bottom: 14px;">Portal Farmaceuty</h2>
+                    <p data-i18n="index.pharmacyDesc" style="color: var(--text-muted); margin-bottom: 28px;">
+                        Realizuj recepty z automatycznym silnikiem rabatowym. Progi zniżek i obsługa kodów promocyjnych.
+                    </p>
+                </div>
+                <a href="pharmacy.html" class="btn btn-outline" data-i18n="index.pharmacyBtn">Otwórz Portal Farmaceuty</a>
+            </div>
+
+            <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; text-align: center; padding: 44px 28px; margin-bottom: 0;">
+                <div>
+                    <div style="font-size: 3.75rem; margin-bottom: 20px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));">🛠️</div>
+                    <h2 data-i18n="index.adminTitle" style="margin-bottom: 14px;">Panel Administratora</h2>
+                    <p data-i18n="index.adminDesc" style="color: var(--text-muted); margin-bottom: 28px;">
+                        Przeglądaj wszystkie recepty w bazie, filtruj po statusie i zarządzaj wpisami.
+                    </p>
+                </div>
+                <a href="admin.html" class="btn btn-outline" data-i18n="index.adminBtn">Otwórz Panel Administratora</a>
+            </div>
+        </div>
+
+        <footer style="margin-top: 56px; text-align: center; border-top: 1px solid var(--border); padding-top: 32px;">
+            <p data-i18n="index.footer" style="color: var(--text-muted); font-size: 0.8rem;">
+                © 2026 MediFlow | Zadanie na przedmiot - Politechnika Poznańska
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/i18n.js"></script>
+</body>
+</html>
